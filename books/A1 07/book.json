@@ -1,0 +1,44 @@
+﻿{
+"id": "A1 07",
+"title": "Madagascar",
+"author": "Daniel Austin, Hilary Bradt",
+"year": null,
+"decade": "2010s",
+"topic": "Travel Guide",
+"lang": "English",
+"format": "A1 07",
+"rating": null,
+"pages": 448,
+"publisher": "Bradt Travel Guides",
+"collection": "Bradt",
+"edition": "11",
+"isbn": "978-1-84162-498-3",
+"coverImg": "books/A1 07/A1 07.png",
+"desc": "This authoritative and scholarly travel guide to Madagascar, in its 11th edition, is the original and most comprehensive guide to the island. Written by Daniel Austin (who has spent nearly two years traveling in Madagascar since 2004 and is secretary of the Anglo-Malagasy Society) and Hilary Bradt (founder of Bradt Travel Guides, who has visited the island more than 30 times), the guide features contributions from world-renowned naturalists. Part One covers general information including geography, climate, history, government, economy, people and culture (origins, beliefs, customs, ethnic groups, language), natural history (geology, flora, fauna, ecosystems, conservation, protected areas), practical information (when to visit, itineraries, tour operators, red tape, getting there, money, transport, accommodation, eating and drinking, shopping), health and safety, and responsible tourism. Part Two provides detailed regional coverage: Antananarivo and area, the highlands south of Tana (Antsirabe, Ambositra, Ranomafana, Fianarantsoa, Ambalavao, Andringitra), the south (Isalo, Toliara, Ifaty, Anakao, Taolagnaro, Mandrare Valley, Berenty), east of Tana (Lake Alaotra, Zahamena, Andasibe), south of Toamasina (Pangalanes Canal), Toamasina and the northeast (Masoala), Île Sainte Marie, the north (Antsiranana, Montagne d'Ambre, Ankarana, Nosy Be), the west (Mahajanga, Ankarafantsika, Morondava, Tsingy de Bemaraha, river trips), with appendices on historical chronology, Malagasy language, and further information.",
+"toc": [
+{"num": "1", "chapter": "Introduction", "sub": "Introduction", "page": 9, "keywords": ["introduction"]},
+{"num": "2", "chapter": "Part One: General Information", "sub": "The Country · People and Culture · Natural History · Practical Information · Health and Safety · Madagascar and You", "page": 1, "keywords": ["general information", "country", "geography", "climate", "history", "government", "politics", "economy", "people", "culture", "origins", "beliefs", "customs", "society", "ethnic groups", "language", "natural history", "geology", "flora", "fauna", "ecosystems", "conservation", "protected areas", "when to visit", "itineraries", "tour operators", "red tape", "getting there", "what to take", "money", "transport", "accommodation", "eating", "drinking", "public holidays", "shopping", "arts", "entertainment", "communications", "health", "safety", "responsible tourism"]},
+{"num": "3", "chapter": "Part Two: The Guide", "sub": "Antananarivo and Area", "page": 147, "keywords": ["Antananarivo", "Tana", "Ivato airport", "day excursions", "overnight excursions"]},
+{"num": "4", "chapter": "The Highlands South of Tana", "sub": "Tana to Antsirabe · Antsirabe · Ambositra · Ranomafana · Fianarantsoa · Ambalavao · Andringitra", "page": 183, "keywords": ["highlands", "south of Tana", "Antsirabe", "Ambositra", "Ranomafana National Park", "Fianarantsoa", "Ambalavao", "Andringitra Massif", "Ihosy"]},
+{"num": "5", "chapter": "The South", "sub": "Isalo · Makay Massif · Toliara · Ifaty · Anakao · Taolagnaro · Mandrare Valley · Berenty", "page": 216, "keywords": ["south", "Ihosy", "Ranohira", "Isalo National Park", "Makay Massif", "Toliara", "Tuléar", "Ifaty", "Mangily", "Anakao", "Taolagnaro", "Fort Dauphin", "far south", "Mandrare Valley", "Berenty"]},
+{"num": "6", "chapter": "East of Tana", "sub": "Tana to Moramanga · Lake Alaotra · Zahamena · Andasibe · Brickaville · Toamasina", "page": 267, "keywords": ["east of Tana", "Côte Est Railway", "Moramanga", "Lake Alaotra", "Zahamena National Park", "Andasibe", "Brickaville", "Toamasina"]},
+{"num": "7", "chapter": "South of Toamasina", "sub": "Pangalanes Canal · Vatomandry · Mananjary · Taolagnaro", "page": 283, "keywords": ["south of Toamasina", "Pangalanes Canal", "Vatomandry", "Mananjary", "east coast", "Taolagnaro"]},
+{"num": "8", "chapter": "Toamasina and the Northeast", "sub": "Toamasina · Soanierana-Ivongo · Maroantsetra · Masoala · Antalaha · Iharana · Andapa", "page": 297, "keywords": ["Toamasina", "Tamatave", "Soanierana-Ivongo", "Maroantsetra", "Masoala Peninsula", "Antalaha", "Iharana", "Vohemar", "Andapa"]},
+{"num": "9", "chapter": "Île Sainte Marie", "sub": "Main island · Île aux Nattes", "page": 333, "keywords": ["Île Sainte Marie", "Nosy Boraha", "main island", "Île aux Nattes", "Nosy Nato"]},
+{"num": "10", "chapter": "The North", "sub": "Antsiranana · Ramena · Montagne d'Ambre · Ankarana · Ambilobe · Ambanja · Nosy Be", "page": 343, "keywords": ["north", "Antsiranana", "Diego Suarez", "Ramena", "Montagne d'Ambre", "Amber Mountain", "Ankarana National Park", "Ambilobe", "Ambanja", "Nosy Be", "bays", "yachts"]},
+{"num": "11", "chapter": "Nosy Be and Nearby Islands", "sub": "Hell-Ville · Ambatoloaka · Islands around Nosy Be · Mitsio Islands", "page": 369, "keywords": ["Nosy Be", "Hell-Ville", "Andoany", "Ambatoloaka", "beach hotels", "Nosy Komba", "Nosy Tanikely", "Nosy Sakatia", "Nosy Iranja", "Mitsio Islands", "Radama Islands"]},
+{"num": "12", "chapter": "The West", "sub": "Mahajanga · Ankarafantsika · Morondava · Tsingy de Bemaraha · River trips", "page": 393, "keywords": ["west", "Mahajanga", "Majunga", "Ankarafantsika National Park", "Maintirano", "Morondava", "Tsingy de Bemaraha", "river trips", "Tsiribihina", "Manambolo"]},
+{"num": "13", "chapter": "Appendixes", "sub": "Historical chronology · Malagasy language · Further information", "page": 435, "keywords": ["appendix", "historical chronology", "Malagasy language", "further information", "reading"]},
+{"num": "14", "chapter": "Index", "sub": "Index", "page": 448, "keywords": ["index"]}
+],
+"extract": {
+"title": "Ethnic Groups (sample extract)",
+"page": 6,
+"paragraphs": [
+"ANTANKARANA ('THOSE OF THE ROCKS') Living in the north around Antsiranana (Diego Suarez), they are fishermen or cattle raisers whose rulers came from the Sakalava dynasty. Their houses are usually raised on stilts. Numerous fady exist among them governing relations between the sexes in the family; for example a girl may not wash her brother's clothes. The legs of a fowl are the father's portion, whereas among the Merina, for instance, they are given to the children.",
+"ANTANOSY ('PEOPLE OF THE ISLAND') The island is a small one in the Fanjahira River. They live in the southeast, principally around Taolagnaro (Fort Dauphin). Their social structure is based on clans with a 'king' holding great authority over each one. There are strict fady governing relationships in the family. For example, a brother may not sit on or step over his sister's mat. As with many other tribes there are numerous fady regarding pregnancy: a pregnant woman should not sit in the doorway of the house; she should not eat brains; she should not converse with men; people who have no children should not stay in her house overnight. Other fady are that relatives should not eat meat at a funeral and the diggers opening a tomb should not wear clothes. When digging holes for the corner posts of a new house it may be fady to stand up so the job must be performed sitting down.",
+"BARA Originally in the southwest near Toliara, these nomadic cattle raisers now"
+]
+},
+"tags": ["Madagascar", "Bradt", "Daniel Austin", "Hilary Bradt", "travel guide", "11th edition", "Antananarivo", "Tana", "Antsirabe", "Ambositra", "Ranomafana", "Fianarantsoa", "Ambalavao", "Andringitra", "Isalo", "Toliara", "Tuléar", "Ifaty", "Anakao", "Taolagnaro", "Fort Dauphin", "Mandrare Valley", "Berenty", "Lake Alaotra", "Zahamena", "Andasibe", "Toamasina", "Tamatave", "Pangalanes Canal", "Masoala", "Maroantsetra", "Antalaha", "Île Sainte Marie", "Nosy Boraha", "Île aux Nattes", "Antsiranana", "Diego Suarez", "Montagne d'Ambre", "Amber Mountain", "Ankarana", "Nosy Be", "Hell-Ville", "Ambatoloaka", "Mitsio Islands", "Mahajanga", "Majunga", "Ankarafantsika", "Morondava", "Tsingy de Bemaraha", "Tsiribihina", "Manambolo", "ethnic groups", "Antankarana", "Antanosy", "Bara", "fady", "wildlife", "lemurs", "sifakas", "ringtails", "reptiles", "conservation", "responsible tourism", "Anglo-Malagasy Society", "2010s"]
+}

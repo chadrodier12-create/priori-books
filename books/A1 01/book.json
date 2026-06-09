@@ -1,0 +1,127 @@
+{
+  "id": "A1 01",
+  "title": "Madagascar — Le Guide du Routard",
+  "author": "Philippe Gloaguen (dir.)",
+  "year": 2012,
+  "decade": "2010s",
+  "topic": "Travel & Geography",
+  "lang": "French",
+  "format": "A1 01",
+  "rating": 4.7,
+  "pages": 432,
+  "publisher": "Hachette Tourisme",
+  "collection": "Le Guide du Routard",
+  "coverImg": "books/A1 01/A1 01.png",
+  "desc": "Le Guide du Routard Madagascar est la référence incontournable pour explorer la Grande Île. Pratique et complet, il couvre les hautes terres, la côte est, le Grand Sud, le Nord-Ouest et les îles environnantes — avec cartes, hôtels, restaurants, parcs naturels et conseils culturels pour un voyage réussi.",
+  "toc": [
+    {
+      "num": "—",
+      "chapter": "Les questions qu'on se pose le plus souvent",
+      "page": 10
+    },
+    {
+      "num": "—",
+      "chapter": "Les coups de cœur du Routard",
+      "page": 11
+    },
+    {
+      "num": "1",
+      "chapter": "Comment y aller ?",
+      "sub": "Compagnies régulières · Depuis La Réunion · Organismes de voyages",
+      "page": 12
+    },
+    {
+      "num": "2",
+      "chapter": "Madagascar utile",
+      "sub": "ABC · Avant le départ · Argent · Achats · Budget · Climat · Hébergement · Itinéraires · Langue · Santé · Transports…",
+      "page": 32
+    },
+    {
+      "num": "3",
+      "chapter": "Hommes, culture et environnement",
+      "sub": "Boissons · Cuisine · Économie · Environnement · Faune et flore · Géographie · Histoire · Lémuriens · Parcs et réserves · Population · Religions…",
+      "page": 74
+    },
+    {
+      "num": "4",
+      "chapter": "Les Hautes Terres",
+      "sub": "Tananarive (Antananarivo) · Lemur's Park · Les douze collines sacrées de l'Imerina · Ampefy et le lac Itasy",
+      "page": 123
+    },
+    {
+      "num": "5",
+      "chapter": "De Tananarive à Fianarantsoa",
+      "sub": "Antsirabe · Ambositra · Fianarantsoa · Ambalavao · Massif de l'Andringitra · Ranomafana",
+      "page": 163
+    },
+    {
+      "num": "6",
+      "chapter": "La Route du Sud-Est",
+      "sub": "Mananjary · Canal des Pangalanes · Manakara · Farafangana",
+      "page": 202
+    },
+    {
+      "num": "7",
+      "chapter": "Le Grand Sud",
+      "sub": "Parc national de l'Isalo · Ranohira · Tuléar (Toliara) · Anakao · Île de Nosy Ve · Ifaty",
+      "page": 209
+    },
+    {
+      "num": "8",
+      "chapter": "De Tuléar à Fort-Dauphin",
+      "sub": "La Piste des Tombeaux · Fort-Dauphin (Tôlagnaro) · Réserve de Berenty · Parc d'Andohahela",
+      "page": 235
+    },
+    {
+      "num": "9",
+      "chapter": "La Côte au nord de Tuléar",
+      "sub": "Les Vezos, nomades de la mer · D'Ifaty à Salary · Andavadoaka",
+      "page": 253
+    },
+    {
+      "num": "10",
+      "chapter": "Le Moyen-Ouest",
+      "sub": "Descente de la Tsiribihina · Parc des Tsingy de Bemaraha · Morondava · Allée des Baobabs · Forêt de Kirindy",
+      "page": 257
+    },
+    {
+      "num": "11",
+      "chapter": "L'Est",
+      "sub": "Parc Andasibe-Mantadia · Tamatave (Toamasina) · Canal des Pangalanes · Île Sainte-Marie · Côte du Girofle · Côte de la Vanille",
+      "page": 283
+    },
+    {
+      "num": "12",
+      "chapter": "Le Nord-Ouest",
+      "sub": "Diégo-Suarez (Antsiranana) · Parc de la Montagne d'Ambre · Tsingy Rouges · Réserve de l'Ankarana",
+      "page": 348
+    },
+    {
+      "num": "13",
+      "chapter": "L'Île de Nosy Be",
+      "sub": "Hell-Ville · Ambatoloaka · Réserve de Lokobe · Mont Passot · Îles autour de Nosy Be (Komba, Tanikely, Iranja…)",
+      "page": 376
+    },
+    {
+      "num": "14",
+      "chapter": "Majunga (Mahajanga)",
+      "sub": "Cirque Rouge · Grottes d'Anjohibe · Parc national Ankarafantsika",
+      "page": 404
+    },
+    {
+      "num": "—",
+      "chapter": "Index général",
+      "page": 427
+    }
+  ],
+  "extract": {
+    "title": "Histoire — L'insurrection de 1947",
+    "page": 95,
+    "paragraphs": [
+      "Comme sous les régimes précédents, les missions vont être la cible principale des mécontentements. Dans la première décennie du XXe siècle apparaît une société secrète, les VVS (<em>Vy, Vato, Sakelika</em> : fer, pierre, ramification), composée d'intellectuels merinas dont les revendications s'appuient sur une vision idyllique du Japon, qui aurait su allier modernité et tradition tout en préservant la souveraineté nationale. Les membres de ce mouvement seront arrêtés en 1915, condamnés aux travaux forcés et amnistiés en 1921.",
+      "Pendant la Seconde Guerre mondiale, l'administration française de Madagascar reste acquise à Vichy, mais les forces britanniques et sud-africaines rendent la colonie aux Forces françaises libres. Madagascar devient territoire d'outre-mer en 1946. Les revendications sont alors portées par le MDRM (<em>Mouvement démocratique de la rénovation malgache</em>), qui obtient la majorité des voix aux élections locales de 1946 et réclame l'accès à l'indépendance par des voies légales.",
+      "<strong>Le 29 mars 1947, l'insurrection éclate en plusieurs points.</strong> Les paysans attaquent les plantations et exécutent les membres du PADESM. La répression militaire sera féroce : l'estimation sur laquelle les historiens s'accordent est de 89 000 morts du côté des insurgés — chiffre sans doute sous-estimé, d'autant que beaucoup de réfugiés dans les forêts moururent de maladies et de privations.",
+      "Les témoignages font état d'arrestations arbitraires, de tortures et de massacres. Les trois députés du MDRM — Ravoahangy, Rabemananjara et Raseta — sont arrêtés, leur immunité parlementaire levée. Condamnés à mort puis graciés, ils ne seront libérés qu'en 1965. Une question reste posée : qui a donné l'ordre d'insurrection ?"
+    ]
+  }
+}

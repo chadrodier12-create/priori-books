@@ -1,0 +1,41 @@
+﻿{
+"id": "A1 012",
+"title": "Madagaskar",
+"author": "Klaus Liebel, Wolfgang Schmidt",
+"year": 2007,
+"decade": "2000s",
+"topic": "Nature Travel Guide",
+"lang": "German",
+"format": "A1 012",
+"rating": null,
+"pages": 279,
+"publisher": "NTV Reise",
+"collection": "NTV Reise Naturreiseführer",
+"edition": null,
+"isbn": "978-3-86659-034-2",
+"coverImg": "books/A1 012/A1 012.png",
+"desc": "This richly illustrated German-language nature travel guide to Madagascar, the 'Great Island' off the east coast of Africa in the Indian Ocean, introduces readers to the unique fauna and flora of this 'megadiversity center'. Written by Klaus Liebel and Wolfgang Schmidt, the guide covers dense rainforests, bizarre thorn bush savannas, spectacular rock formations, and dream beaches from glamorous tourist resorts to remote coastal stretches. Readers learn where to find lemurs (including red-bellied lemurs, black lemurs, brown lemurs, and the mysterious aye-aye), colorful chameleons, day geckos, and other endemic species. The guide presents all major nature travel destinations including private reserves, national parks, and largely undeveloped island regions. Regions covered: Antananarivo and the highlands (Mandraka, smugglers' path, Ambatolampy, ascent of Tsiafajavona, Ranomafana), the East (Perinet-Analamazaotra Reserve, Toamasina, Canal des Pangalanes, Nosy Boraha/Île Sainte-Marie, Maroantsetra, Nosy Mangabe Reserve, Masoala trek, Marojejy National Park), the North (Antsiranana/Diego Suarez, Ankarana National Park, Nosy Be), the South (Taolanaro/Fort Dauphin, Berenty Private Reserve, Isalo National Park), and the West (Morondava, Route des Baobabs, Kirindy, Tsingy de Bemaraha). The guide also addresses pressing environmental issues and includes practical information for nature travel, a German-Malagasy word list of animal, plant and geographic terms, and literature recommendations.",
+"toc": [
+{"num": "1", "chapter": "Allgemeines", "sub": "Kleine Landeskunde · Entwicklungsgeschichte und Geographie · Klima · Tierwelt · Säugetiere · Vögel · Reptilien und Amphibien · Meerestiere · Süßwasserfische · Wirbellose · Pflanzenwelt · Bevölkerung · Macht der Ahnen · Naturschutz", "page": 10, "keywords": ["Allgemeines", "Landeskunde", "Entwicklungsgeschichte", "Geographie", "Klima", "Tierwelt", "Säugetiere", "Vögel", "Reptilien", "Amphibien", "Meerestiere", "Süßwasserfische", "Wirbellose", "Pflanzenwelt", "Bevölkerung", "Macht der Ahnen", "Naturschutz"]},
+{"num": "2", "chapter": "Antananarivo und das Hochland", "sub": "Antananarivo · Mandraka und Schmugglerpfad · Ambatolampy · Besteigung des Tsiafajavona · Ranomafana", "page": 86, "keywords": ["Antananarivo", "Hochland", "Mandraka", "Schmugglerpfad", "Ambatolampy", "Tsiafajavona", "Ranomafana"]},
+{"num": "3", "chapter": "Der Osten", "sub": "Tana nach Toamasina · Perinet-Analamazaotra · Toamasina · Canal des Pangalanes · Nosy Boraha · Maroantsetra · Nosy Mangabe · Masoala-Treck · Marojejy", "page": 103, "keywords": ["Osten", "Toamasina", "Tamatave", "Perinet-Analamazaotra", "Réserve de Faune", "Canal de Pangalanes", "Nosy Boraha", "Sainte-Marie", "Maroantsetra", "Nosy Mangabe", "Masoala", "Marojejy"]},
+{"num": "4", "chapter": "Der Norden", "sub": "Antsiranana · Nordspitze · Ankarana · Nosy Be", "page": 152, "keywords": ["Norden", "Antsiranana", "Diégo Suarez", "Nordspitze", "Ankarana", "Ankarana-Nationalpark", "Nosy Be"]},
+{"num": "5", "chapter": "Der Süden", "sub": "Tana nach Taolanaro · Taolanaro · Berenty · Taolanaro nach Toliara · Tana nach Toliara · Toliara · Isalo", "page": 175, "keywords": ["Süden", "Taolanaro", "Fort Dauphin", "Berenty", "Privatschutzgebiet", "Toliara", "Tuléar", "Isalo", "Isalo-Nationalpark"]},
+{"num": "6", "chapter": "Der Westen", "sub": "Morondava · Route des Baobabs · Kirindy · Tsingy de Bemaraha", "page": 226, "keywords": ["Westen", "Morondava", "Route des Baobabs", "Baobabs", "Kirindy", "Tsingy de Bemaraha"]},
+{"num": "7", "chapter": "Praktische Informationen zu Naturreisen", "sub": "Praktische Informationen zu Naturreisen in Madagaskar", "page": 256, "keywords": ["praktische Informationen", "Naturreisen", "Reisehinweise"]},
+{"num": "8", "chapter": "Kurze Wörterliste", "sub": "Deutsch-Madagassisch", "page": 276, "keywords": ["Wörterliste", "Deutsch", "Madagassisch", "Sprache"]},
+{"num": "9", "chapter": "Literatur", "sub": "Literatur", "page": 279, "keywords": ["Literatur", "Bücher"]}
+],
+"extract": {
+"title": "Lemuren (Lemurs)",
+"page": 31,
+"paragraphs": [
+"Eulemur rubriventer\nRotbauchlemur",
+"Dieser tag- und nachtaktive Halbaffe lebt recht scheu und zurückgezogen in den mittleren Höhenlagen der östlichen Regenwälder. Die Tiere weisen oberseits eine bräunliche bis rötliche Färbung auf, wobei man die Männchen leicht an den weißen Flecken unterhalb der Augen erkennen kann. Besonders häufig kommt diese mittelgroße Art (Kopf-Rumpf-Länge 42 cm bei einer Schwanzlänge von 53 cm) in den Wäldern bei Ranomafana vor, wo man sie auch am einfachsten beobachten kann. Diese Halbaffen leben immer paarweise mit ihren Jungen zusammen. Sie ernähren sich von Früchten, verzehren aber auch Blüten.",
+"Eulemur macaco\nSchwarzer Lemur oder Mohrenmaki",
+"Diese lebhafte, meist tagaktive Lemurenart lebt nur an einem kleinen Abschnitt der Nordwestküste Madagaskars und auf den vorgelagerten Inseln Nosy Be und Nosy Ambariovato. Auf letztgenannter wurden die Tiere durch ständiges Füttern über Jahre hinweg sehr stark an den Menschen gewöhnt; daher erwarten sie heute regelrecht die zu einem Tagesausflug von der Insel Nosy Be herüberkommenden Touristen, um sich mit Bananen und anderem Obst füttern zu lassen. Trotz ihrer Gewöhnung an den Menschen leben die Lemuren hier völlig frei. Auf Nosy Be kann man die meist in Gruppen aus 4 bis 15 Tieren umherwandernden Halbaffen am leichtesten in Lokobe beobachten. Die Art zeichnet sich durch einen auffallenden Geschlechtsdimorphismus aus: Während die Männchen ein schwarzes Fell besitzen, sind die Weibchen rostbraun und haben weiße Ohrbüschel. Diese Frucht- und Blattfresser erreichen eine Kopf-Rumpf-Länge von 45 cm und eine Schwanzlänge von 64 cm.",
+"Eulemur fulvus\nBrauner Lemur",
+"Die sieben Unterarten des Braunen Lemurs bewohnen fast die gesamten Küstengebiete Madagaskars mit Ausnahme des Südens. Dabei können sie gelegentlich bis in mittlere Höhenlagen emporsteigen. Ihre Oberseite weist meist einen ..."
+]
+},
+"tags": ["Madagaskar", "Madagascar", "NTV Reise", "Klaus Liebel", "Wolfgang Schmidt", "Naturreiseführer", "nature travel guide", "German", "2007", "2000s", "Antananarivo", "Hochland", "Mandraka", "Ambatolampy", "Tsiafajavona", "Ranomafana", "Osten", "Perinet-Analamazaotra", "Toamasina", "Tamatave", "Canal des Pangalanes", "Nosy Boraha", "Sainte-Marie", "Maroantsetra", "Nosy Mangabe", "Masoala", "Marojejy", "Norden", "Antsiranana", "Diégo Suarez", "Ankarana", "Nosy Be", "Süden", "Taolanaro", "Fort Dauphin", "Berenty", "Toliara", "Tuléar", "Isalo", "Westen", "Morondava", "Route des Baobabs", "Kirindy", "Tsingy de Bemaraha", "lemurs", "Rotbauchlemur", "Schwarzer Lemur", "Brauner Lemur", "Eulemur rubriventer", "Eulemur macaco", "Eulemur fulvus", "chameleons", "geckos", "aye-aye", "biodiversity", "conservation", "Naturschutz", "flora", "fauna", "rainforest", "beaches", "national parks", "private reserves", "German-Malagasy word list"]}

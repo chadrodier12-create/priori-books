@@ -1,0 +1,90 @@
+{
+  "id": "A1 02",
+  "title": "Madagascar — Le Guide du Routard",
+  "author": "Philippe Gloaguen (dir.)",
+  "year": 2014,
+  "decade": "2010s",
+  "topic": "Travel & Geography",
+  "lang": "French",
+  "format": "A1 02",
+  "rating": 4.7,
+  "pages": 463,
+  "publisher": "Hachette Tourisme",
+  "collection": "Le Guide du Routard",
+  "coverImg": "books/A1 02/A1 02.png",
+  "desc": "Édition 2014 du Guide du Routard Madagascar, référence incontournable pour explorer la Grande Île. Couvre les hautes terres, la côte est, le Grand Sud, le Nord-Ouest et les îles — avec cartes, hôtels, restaurants, parcs naturels et conseils culturels pour un voyage réussi.",
+  "toc": [
+    {
+      "num": "1",
+      "chapter": "Les Hautes Terres",
+      "sub": "Tananarive (Antananarivo) · Lemur's Park · Douze collines sacrées de l'Imerina",
+      "page": 125
+    },
+    {
+      "num": "2",
+      "chapter": "De Tananarive à Fianarantsoa",
+      "sub": "Antsirabe · Ambositra · Villages zafimaniry · Fianarantsoa · Ambalavao · Ranomafana",
+      "page": 165
+    },
+    {
+      "num": "3",
+      "chapter": "La Route du Sud-Est",
+      "sub": "Mananjary · Canal des Pangalanes · Manakara",
+      "page": 207
+    },
+    {
+      "num": "4",
+      "chapter": "Le Grand Sud",
+      "sub": "Parc National de l'Isalo · Tuléar (Toliara) · Anakao · Baie d'Ifaty",
+      "page": 214
+    },
+    {
+      "num": "5",
+      "chapter": "De Tuléar à Fort-Dauphin",
+      "sub": "Piste des Tombeaux · Fort-Dauphin (Tôlagnaro) · Réserve de Berenty · Parc d'Andohahela",
+      "page": 241
+    },
+    {
+      "num": "6",
+      "chapter": "La Côte au nord de Tuléar",
+      "sub": "Les Vezos · D'Ifaty à Salary · Andavadoaka",
+      "page": 259
+    },
+    {
+      "num": "7",
+      "chapter": "Le Moyen-Ouest",
+      "sub": "Descente de la Tsiribihina · Parc des Tsingy de Bemaraha · Morondava · Allée des Baobabs",
+      "page": 263
+    },
+    {
+      "num": "8",
+      "chapter": "L'Est",
+      "sub": "Parc Andasibe-Mantadia · Tamatave · Canal des Pangalanes · Île Sainte-Marie · Côte du Girofle · Côte de la Vanille",
+      "page": 289
+    },
+    {
+      "num": "9",
+      "chapter": "Le Nord-Ouest",
+      "sub": "Diégo-Suarez · Parc de la Montagne d'Ambre · Tsingy Rouges · Réserve de l'Ankarana",
+      "page": 361
+    },
+    {
+      "num": "10",
+      "chapter": "L'Île de Nosy Be",
+      "sub": "Hell-Ville · Ambatoloaka · Réserve de Lokobe · Mont Passot · Îles autour de Nosy Be",
+      "page": 389
+    },
+    {
+      "num": "11",
+      "chapter": "Majunga (Mahajanga)",
+      "sub": "Cirque Rouge · Grottes d'Anjohibe · Parc national Ankarafantsika",
+      "page": 420
+    },
+    {
+      "num": "—",
+      "chapter": "Index général",
+      "page": 458
+    }
+  ],
+  "extract": null
+}

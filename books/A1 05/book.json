@@ -1,0 +1,47 @@
+﻿{
+"id": "A1 05",
+"title": "Madagascar Wildlife",
+"author": "Nick Garbutt, Hilary Bradt, Derek Schuurman",
+"year": 2008,
+"decade": "2000s",
+"topic": "Wildlife Guide",
+"lang": "English",
+"format": "A1 05",
+"rating": null,
+"pages": 167,
+"publisher": "Bradt Travel Guides",
+"collection": "Bradt",
+"edition": "3",
+"isbn": "978-1-84162-245-3",
+"coverImg": "books/A1 05/A1 05.png",
+"desc": "This lavishly illustrated wildlife guide celebrates the unique fauna of Madagascar, a true 'promised land' for naturalists. Written by tour leaders and natural-history enthusiasts, the third edition has been completely rewritten and redesigned with over 280 colour photographs and 32 additional pages. The guide covers all major groups from mammals (lemurs, Malagasy carnivores, tenrecs, rodents, bats, whales) to birds (including vangas and the elusive blue pigeon), reptiles and frogs (chameleons, geckos, snakes, tortoises, turtles), and invertebrates (butterflies, millipedes, spiders). It features lively descriptions of animals and their behaviour, concise information on where best to see them, and details on 22 top parks and reserves: Montagne d'Ambre, Marojejy, Masoala, Nosy Mangabe, Aye-Aye Island, Andasibe-Mantadia, Ranomafana, Ankarana, Daraina, Anjajavy, Ankarafantsika, Bemaraha, Kirindy, Zombitse, Andringitra, Isalo, Ifaty, Andohahela, and Berenty. The guide also covers threatened wetlands (Betsiboka Delta, Lac Kinkony, Torotorofotsy), nocturnal wildlife, camouflage adaptations, conservation issues, and practical advice on how visitors can get involved in conservation.",
+"toc": [
+{"num": "1", "chapter": "Introduction", "sub": "Technical terms · Classification", "page": 1, "keywords": ["introduction", "technical terms", "classification", "evolution", "Gondwana", "endemic", "Joseph Philibert Commerson"]},
+{"num": "2", "chapter": "Habitats and Wildlife Hotspots", "sub": "Rainforest · Montagne d'Ambre · Marojejy · Masoala · Nosy Mangabe · Aye-Aye Island · Andasibe-Mantadia · Ranomafana", "page": 7, "keywords": ["habitats", "wildlife hotspots", "rainforest", "Montagne d'Ambre", "Marojejy", "Masoala", "Nosy Mangabe", "Aye-Aye Island", "Andasibe-Mantadia", "Ranomafana"]},
+{"num": "3", "chapter": "Deciduous Forests", "sub": "Ankarana · Daraina · Anjajavy · Ankarafantsika · Bemaraha · Kirindy · Zombitse", "page": 21, "keywords": ["deciduous forests", "seasonally dry forests", "Ankarana", "Daraina", "Anjajavy", "Ankarafantsika", "Bemaraha", "Kirindy", "Zombitse"]},
+{"num": "4", "chapter": "The Southern Region", "sub": "Andringitra · Isalo · Ifaty · Andohahela · Berenty", "page": 33, "keywords": ["southern region", "Andringitra", "Isalo", "Ifaty", "Andohahela", "Berenty"]},
+{"num": "5", "chapter": "Threatened Wetlands", "sub": "Betsiboka Delta · Lac Kinkony · Mahavavy Delta · Torotorofotsy", "page": 42, "keywords": ["threatened wetlands", "Betsiboka Delta", "Lac Kinkony", "Mahavavy Delta", "Torotorofotsy"]},
+{"num": "6", "chapter": "Mammals", "sub": "Lemurs · Malagasy carnivores · Tenrecs · Rodents · Bats · Whales and whale-watching", "page": 47, "keywords": ["mammals", "lemurs", "Malagasy carnivores", "tenrecs", "rodents", "bats", "whales", "whale-watching"]},
+{"num": "7", "chapter": "Birds", "sub": "Primitive parrots · Vanga beaks · Back from the brink · Rhapsody in blue", "page": 87, "keywords": ["birds", "primitive parrots", "vanga beaks", "endemic birds", "blue pigeon"]},
+{"num": "8", "chapter": "Reptiles and Frogs", "sub": "Chameleons · Geckos · Other lizards · Snakes · Tortoises · Turtles · Frogs", "page": 99, "keywords": ["reptiles", "frogs", "chameleons", "geckos", "lizards", "snakes", "tortoises", "turtles"]},
+{"num": "9", "chapter": "Invertebrate Conservation Issues", "sub": "In and out of hiding · Out of hiding · Millipedes · Spiders · Other land invertebrates · Conservation issues", "page": 131, "keywords": ["invertebrates", "butterflies", "millipedes", "spiders", "conservation", "orchid and moth"]},
+{"num": "10", "chapter": "Madagascar at Night", "sub": "From dusk to dawn", "page": 155, "keywords": ["night", "nocturnal", "dusk to dawn", "shot in the dark"]},
+{"num": "11", "chapter": "Camouflage", "sub": "Safety matches", "page": 159, "keywords": ["camouflage", "safety matches", "twig-mimic snake"]},
+{"num": "12", "chapter": "Further Information", "sub": "Further Information", "page": 164, "keywords": ["further information", "reading", "resources"]},
+{"num": "13", "chapter": "Index", "sub": "Index", "page": 167, "keywords": ["index"]}
+],
+"extract": {
+"title": "Introduction",
+"page": 1,
+"paragraphs": [
+"AN INTRODUCTION TO THE WILDLIFE OF MADAGASCAR",
+"Of Madagascar I can say to naturalists that it is truly their promised land. There Nature seems to have retreated into a private sanctuary to work on models other than those she has created elsewhere. At every step one encounters the most strange and marvellous forms.",
+"Joseph Philibert Commerson, 1771",
+"Madagascar had been enchanting naturalists long before Charles Darwin visited the Galápagos and began developing his theories on evolution. Unlike these islands, which were born through volcanic eruptions, Madagascar was once part of a huge supercontinent that covered most of the southern hemisphere. Some 200 million years ago (mya), when dinosaurs dominated the earth (the oldest dinosaur fossils ever discovered are from southern Madagascar and date back 230 million years), Gondwana began to break up and the present-day continents of Africa, South America, India, Antarctica and Australia slowly separated.",
+"Madagascar (with India still attached) broke free from Africa some 165mya and drifted southeastward. The island had reached its current position by 80mya, when the Indian portion became detached, leaving Madagascar isolated along with all its stowaway dinosaurs. However, strong links between present-day reptiles in Madagascar and South America, suggest that land bridges probably once connected the two via Antarctica.",
+"Nonetheless, the majority of the more recently evolved life forms we see today arrived after Madagascar had become isolated. Most likely, the ancestors of land mammals – and many of the reptiles and even frogs – rafted across the Mozambique Channel on floating clumps of vegetation washed out to sea after heavy storms. Few survived this perilous crossing, and consequently many of Africa's familiar groups are absent from Madagascar: the cats and dogs, along with their prey animals, antelopes and other ungulates.",
+"Geological forces thrust up the high mountain range that runs down the centre of the island, creating dramatically different climates: wet in the east, dry in the west and drier still in the south. The flora developed according to this distribution of rainfall and the fauna subsequently evolved to occupy the many niches on the new mini-continent: rainforest, deciduous forest, mountains and semi-desert. No-one can say how many species there are today in Madagascar – perhaps more than 200,000 – but it is known that the majority are found nowhere else. Over 80% of the wildlife is unique to the island (endemic) and much of it is startlingly different from anything found elsewhere in the world."
+]
+},
+"tags": ["Madagascar", "wildlife", "Bradt", "Nick Garbutt", "Hilary Bradt", "Derek Schuurman", "lemurs", "birds", "reptiles", "frogs", "chameleons", "geckos", "snakes", "tortoises", "tenrecs", "bats", "whales", "whale-watching", "invertebrates", "butterflies", "millipedes", "spiders", "national parks", "Montagne d'Ambre", "Marojejy", "Masoala", "Nosy Mangabe", "Andasibe-Mantadia", "Ranomafana", "Ankarana", "Daraina", "Anjajavy", "Ankarafantsika", "Bemaraha", "Kirindy", "Zombitse", "Andringitra", "Isalo", "Ifaty", "Andohahela", "Berenty", "Betsiboka Delta", "Lac Kinkony", "Torotorofotsy", "rainforest", "deciduous forest", "wetlands", "endemic species", "biodiversity", "conservation", "camouflage", "nocturnal wildlife", "Gondwana", "evolution", "travel guide", "2008", "2000s"]
+}

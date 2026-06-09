@@ -1,0 +1,44 @@
+﻿{
+"id": "A1 09",
+"title": "Madagascar",
+"author": "Petit Futé",
+"year": 2026,
+"decade": "2020s",
+"topic": "Travel Guide",
+"lang": "French",
+"format": "A1 09",
+"rating": null,
+"pages": 429,
+"publisher": "Petit Futé",
+"collection": "Country Guide",
+"edition": "2026-2027",
+"isbn": "978-2-305-12442-1",
+"coverImg": "books/A1 09/A1 09.png",
+"desc": "This French-language travel guide to Madagascar, part of the Petit Futé series for the 2026-2027 season, presents the island beyond clichés as a sanctuary of nature and a continent-island as large as France and the Benelux combined. The guide showcases Madagascar's varied and powerful landscapes: carved mountains, tropical forests, wild beaches, terraced rice fields, vast plateaus, and burning savannah dotted with baobabs, with unique wildlife led by emblematic lemurs. The guide covers Antananarivo and its environs (including the Twelve Sacred Hills), the Route du Sud (RN7) through the Hautes Terres, Isalo and the Makay Massif, the Côte du Capricorne (Tuléar region, Vezo coast, Fort-Dauphin, Mahafaly and Antandroy country), the Côte des Contrastes around Fort-Dauphin, Menabe (Alley of Baobabs), the Côte du Palissandre (Tamatave, Canal des Pangalanes, north of Tamatave), Île Sainte-Marie and Île aux Nattes, the Côte de la Vanille (between Toamasina and Diego-Suarez), the Route du Nord (Boeny, Côte des Îles Vierges), Nosy Be and its surrounding islands (Nosy Komba, Radama archipelago), and the Côte Émeraude. The guide includes practical information on when to go, itineraries, distances, geography, nature, climate, environment, history, current issues, architecture, arts, music, literature, cinema, population, society, religions, shopping, sports, gastronomy, and an agenda, as well as organizing your stay (transport, accommodations, tours, agencies).",
+"toc": [
+{"num": "1", "chapter": "Inspirer", "sub": "Quand y aller · Bonnes raisons · 12 mots-clés · Table des distances · Idées de séjour · Pratique", "page": 6, "keywords": ["quand y aller", "bonnes raisons", "mots-clés", "distances", "itinéraires", "pratique"]},
+{"num": "2", "chapter": "Découvrir", "sub": "RN7 · Géographie · Nature · Climat · Environnement · Histoire · Enjeux actuels · Architecture · Beaux-arts · Musiques · Littérature · Cinéma · Population · Société · Religions · Que rapporter · Sports · Gastronomie · Agenda", "page": 31, "keywords": ["Route Nationale 7", "géographie", "nature", "climat", "environnement", "histoire", "enjeux actuels", "architecture", "beaux-arts", "musiques", "littérature", "écran", "population", "société", "religions", "souvenirs", "sports", "loisirs", "gastronomie", "agenda"]},
+{"num": "3", "chapter": "Antananarivo et ses environs", "sub": "Tana · Douze collines sacrées · Ouest des Hautes Terres", "page": 101, "keywords": ["Antananarivo", "Tana", "douze collines sacrées", "ouest des Hautes Terres", "Ampefy", "lac Itasy"]},
+{"num": "4", "chapter": "Route du Sud", "sub": "Hautes Terres · Route du Sud-Est · Isalo · Massif du Makay", "page": 171, "keywords": ["Route du Sud", "RN7", "Hautes Terres", "Antsirabe", "lac Tritriva", "randonnées", "Anjanamanjaka", "Betafo", "Falaise du Roi", "Route du Sud-Est", "Isalo", "Makay Massif"]},
+{"num": "5", "chapter": "Côte du Capricorne", "sub": "Région de Tuléar · Côte saphir / Vezo · Route côtière vers Fort Dauphin · Pays mahafaly et antandroy", "page": 213, "keywords": ["Côte du Capricorne", "Tuléar", "Toliara", "baobabs", "Côte saphir", "Vezo", "Fort Dauphin", "Taolagnaro", "Mahafaly", "Antandroy"]},
+{"num": "6", "chapter": "Côte des Contrastes", "sub": "Région de Fort-Dauphin", "page": 243, "keywords": ["Côte des Contrastes", "Fort Dauphin", "escapades", "paysages"]},
+{"num": "7", "chapter": "Menabe", "sub": "Forêt de baobabs · Morondava", "page": 257, "keywords": ["Menabe", "forêt de baobabs", "Allée des Baobabs", "Morondava", "plages", "fonds marins"]},
+{"num": "8", "chapter": "Côte du Palissandre", "sub": "Route de l'est · Canal des Pangalanes · Côte Nord de Tamatave", "page": 277, "keywords": ["Côte du Palissandre", "Tamatave", "Toamasina", "Canal des Pangalanes", "route de l'est", "côte nord"]},
+{"num": "9", "chapter": "Île Sainte-Marie", "sub": "Sainte-Marie · Île aux Nattes", "page": 299, "keywords": ["Île Sainte-Marie", "Sainte-Marie", "Île aux Nattes", "plages", "tropicale"]},
+{"num": "10", "chapter": "Côte de la Vanille", "sub": "Toamasina à Diego-Suarez", "page": 315, "keywords": ["Côte de la Vanille", "vanille", "girofle", "Toamasina", "Diego-Suarez", "Antsiranana", "jungle", "océan"]},
+{"num": "11", "chapter": "Route du Nord", "sub": "Boeny · Côte des Îles Vierges", "page": 327, "keywords": ["Route du Nord", "Boeny", "Mahajanga", "Majunga", "Côte des Îles Vierges"]},
+{"num": "12", "chapter": "Nosy Be", "sub": "Nosy Be · Îles autour · Nosy Komba · Radama", "page": 347, "keywords": ["Nosy Be", "île aux parfums", "ylang-ylang", "plages", "Nosy Komba", "Nosy Tanikely", "Nosy Sakatia", "Nosy Iranja", "Radama", "Mitsio"]},
+{"num": "13", "chapter": "Côte Émeraude", "sub": "Côte Émeraude", "page": 389, "keywords": ["Côte Émeraude", "nature", "contrastes", "montagnes", "mer"]},
+{"num": "14", "chapter": "Organiser son séjour", "sub": "S'y rendre · Séjours & Circuits · Se loger · Se déplacer · S'informer · Rester · Index", "page": 411, "keywords": ["organisation", "transports", "hébergements", "agences", "circuits", "se déplacer", "s'informer", "index"]}
+],
+"extract": {
+"title": "Introduction",
+"page": 2,
+"paragraphs": [
+"Madagascar",
+"AU-DELÀ DES CLICHÉS !",
+"Sanctuaire de la nature, île-continent… le marketing touristique encense cette terre au large de l'Afrique, pourtant si proche, parfois, de l'Asie. Grande comme la France et le Benelux réunis, Madagascar a plus à offrir que des stéréotypes. Ses paysages sont également variés et puissants : montagnes ciselées, forêts tropicales, plages sauvages, terrasses rizières, vastes plateaux, ou savane brûlante plantée de baobabs ; sa faune est unique au monde, les emblématiques lémuriens en tête de liste. Les mots manquent pour décrire les fascinants jeux de la nature… Le voyageur revient comme hypnotisé de Mada, cette terre extraordinaire, où tout est possible en étant improbable. Pourtant, les crises s'y succèdent, les infrastructures s'y dégradent, l'ère moderne étend son ombre. Mais l'âme malagasy, si riche de croyances et de cérémonies, subsiste. Elle vibre toujours avec la même vigueur, avec la même intensité, sur les Hautes Terres ou sur les longues côtes. Bien des rencontres extraordinaires jalonneront votre route. Vous ne pourrez rester insensibles à la beauté des Malgaches, à ces visages à mi-chemin entre l'Asie et l'Afrique, à ces manières d'être au monde si multiples aussi. Tant de contrastes apparaissent au cours du voyage. Le piroguier Vezo semble éloigné du musulman Ankanara de Diégo, du Merino aux cheveux lisses de la capitale ou du Franco-Malgache de Nosy Be, pourtant une grandeur de cœur les unit.",
+"Madagascar se donne avec générosité : la surprise vous attend à chaque instant !"
+]
+},
+"tags": ["Madagascar", "Petit Futé", "travel guide", "French", "2026", "2027", "2020s", "Antananarivo", "Tana", "RN7", "Route du Sud", "Hautes Terres", "Antsirabe", "lac Tritriva", "Isalo", "Makay", "Côte du Capricorne", "Tuléar", "Toliara", "Vezo", "Fort Dauphin", "Taolagnaro", "Mahafaly", "Antandroy", "Menabe", "Allée des Baobabs", "Morondava", "Côte du Palissandre", "Tamatave", "Toamasina", "Canal des Pangalanes", "Île Sainte-Marie", "Île aux Nattes", "Côte de la Vanille", "Diego Suarez", "Antsiranana", "Route du Nord", "Boeny", "Mahajanga", "Majunga", "Côte des Îles Vierges", "Nosy Be", "ylang-ylang", "Nosy Komba", "Radama", "Côte Émeraude", "lemurs", "baobabs", "biodiversity", "ecotourism", "gastronomy", "music", "literature", "cinema", "architecture", "society", "religions", "practical information"]}

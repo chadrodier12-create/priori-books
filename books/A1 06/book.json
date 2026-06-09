@@ -1,0 +1,44 @@
+﻿{
+"id": "A1 06",
+"title": "Madagascar Highlights",
+"author": "Daniel Austin, Hilary Bradt",
+"year": null,
+"decade": "2010s",
+"topic": "Travel Guide",
+"lang": "English",
+"format": "A1 06",
+"rating": null,
+"pages": 258,
+"publisher": "Bradt Travel Guides",
+"collection": "Bradt Highlights",
+"edition": "1",
+"isbn": "978-1-84162-425-9",
+"coverImg": "books/A1 06/A1 06.png",
+"desc": "This selective travel guide from Bradt Highlights focuses on Madagascar's best national parks, cultural sites, and activities as chosen by Bradt's experts on the country. Written by Daniel Austin and Hilary Bradt (who first visited Madagascar in 1976 and returned with groups for decades), the guide serves both as a pre-trip resource and an informative tour companion. Coverage includes Antananarivo and surrounds (including Andasibe area), RN7 (the classic route south from Antananarivo to Ambositra, Fianarantsoa, Ihosy, Toliara, Ifaty, and Anakao), Taolagnaro (Fort Dauphin) and surrounds, the north and islands (Antsiranana and the bays, islands of the northwest), the remote west (Mahajanga, Morondava), and eastern adventure (Pangalanes Canal, Toamasina, northeastern rainforests, Île Sainte Marie). The guide features dedicated chapters on history and people (from early settlers to the Merina Kingdom), the natural world (habitats, conservation, plant life, lemurs, birds, reptiles, frogs), trip planning (when to visit, booking, 20 top attractions, red tape, health, finances), on-the-ground practicalities (getting around, protected areas, eating, shopping, communications), and a Malagasy language section.",
+"toc": [
+{"num": "1", "chapter": "Introduction", "sub": "Introducing Madagascar", "page": 1, "keywords": ["introduction", "Hilary Bradt", "Centre Fihavanana", "baobabs", "chameleons", "tortoises", "lemurs"]},
+{"num": "2", "chapter": "History and People", "sub": "History · People", "page": 2, "keywords": ["history", "people", "first Europeans", "Portuguese", "Arab settlements", "pirates", "slave traders", "Merina Kingdom", "Andrianampoinimerina", "Ambohimanga", "King Radama I", "Britain"]},
+{"num": "3", "chapter": "The Natural World", "sub": "World's oldest island · Habitats and conservation · Plant life · Wildlife", "page": 24, "keywords": ["natural world", "oldest island", "habitats", "conservation", "plant life", "wildlife", "lemurs", "birds", "reptiles", "frogs"]},
+{"num": "4", "chapter": "Planning a Trip", "sub": "When to visit · Booking a trip · 20 top attractions · Red tape · Getting there · Health and safety · What to take · Organising your finances", "page": 62, "keywords": ["planning", "when to visit", "booking", "itinerary", "20 top attractions", "red tape", "getting there", "health", "safety", "what to take", "finances"]},
+{"num": "5", "chapter": "On the Ground", "sub": "Health and safety · Getting around · Visiting protected areas · Eating and drinking · Banking · Shopping · Media, communications and business", "page": 86, "keywords": ["on the ground", "health", "safety", "getting around", "protected areas", "eating", "drinking", "banking", "foreign exchange", "shopping", "media", "communications", "business"]},
+{"num": "6", "chapter": "Madagascar Highlights", "sub": "Antananarivo and Surrounds · Andasibe area", "page": 103, "keywords": ["highlights", "Antananarivo", "Tana", "Andasibe"]},
+{"num": "7", "chapter": "RN7: The Route South", "sub": "Antananarivo to Ambositra · Around Fianarantsoa · Ihosy to Toliara · Ifaty · Anakao", "page": 128, "keywords": ["RN7", "route south", "Antananarivo", "Ambositra", "Fianarantsoa", "Ihosy", "Toliara", "Tuléar", "Ifaty", "Anakao"]},
+{"num": "8", "chapter": "Taolagnaro and Surrounds", "sub": "Taolagnaro and Surrounds", "page": 168, "keywords": ["Taolagnaro", "Fort Dauphin", "surrounds"]},
+{"num": "9", "chapter": "The North and Islands", "sub": "Antsiranana and the bays · South of Antsiranana · Islands of the northwest", "page": 178, "keywords": ["north", "islands", "Antsiranana", "Diego Suarez", "bays", "south of Antsiranana", "northwest islands"]},
+{"num": "10", "chapter": "The Remote West", "sub": "Mahajanga and the northwest · Morondava and the west", "page": 204, "keywords": ["remote west", "Mahajanga", "Majunga", "northwest", "Morondava", "west"]},
+{"num": "11", "chapter": "Eastern Adventure", "sub": "South of Mananjary · Pangalanes Canal and Toamasina · Northeastern rainforests · Île Sainte Marie", "page": 222, "keywords": ["eastern adventure", "Mananjary", "Pangalanes Canal", "Toamasina", "Tamatave", "northeastern rainforests", "Île Sainte Marie", "Sainte Marie"]},
+{"num": "12", "chapter": "Malagasy language", "sub": "Malagasy language", "page": 250, "keywords": ["Malagasy", "language"]},
+{"num": "13", "chapter": "Selected reading", "sub": "Selected reading", "page": 254, "keywords": ["reading", "bibliography"]},
+{"num": "14", "chapter": "Index", "sub": "Index", "page": 258, "keywords": ["index"]}
+],
+"extract": {
+"title": "Introduction",
+"page": 7,
+"paragraphs": [
+"This picture below, stitched for me by the women at the Centre Fihavanana in Antananarivo, encapsulates everything that is special about Madagascar. Look at the detail: a beautiful white-sand beach, the Malagasy busy about their everyday lives, with children playing and their zebu cattle adorning the hills. Filling in all the spaces are baobabs, chameleons, tortoises and lemurs. Yes, it's Madagascar all right.",
+"I first visited the island in 1976, fell in love with it, and returned in 1982 with a hardy group of tourists. Things were different then – to say that the infrastructure was unreliable is a lie; it was virtually non-existent. The roads were so potholed that at one point an entire car had disappeared into the chasm, the hotels were green with mildew and infested with cockroaches, planes were cancelled on a whim, and the food was dubious. But the wildlife was simply wonderful, and the people delightful. The most recent occasion that I accompanied a group of wildlife enthusiasts was in 2010; we ate superbly, slept in blissful comfort, and travelled on well-made roads. And the wildlife was simply wonderful. In fact these days I actually see more new species, and view the lemurs more closely, than I did 30 years ago. And that hardly seems fair – discomfort should be rewarded with exceptional sightings.",
+"Why is it so much easier now to see the wildlife for which Madagascar is famed? Well, it's partly a question of habituation. The more that wild animals are exposed to harmless people, the sooner they lose their"
+]
+},
+"tags": ["Madagascar", "Highlights", "Bradt", "Daniel Austin", "Hilary Bradt", "travel guide", "Antananarivo", "Tana", "Andasibe", "RN7", "Ambositra", "Fianarantsoa", "Ihosy", "Toliara", "Tuléar", "Ifaty", "Anakao", "Taolagnaro", "Fort Dauphin", "Antsiranana", "Diego Suarez", "Mahajanga", "Majunga", "Morondava", "Pangalanes Canal", "Toamasina", "Tamatave", "Île Sainte Marie", "Sainte Marie", "national parks", "wildlife", "lemurs", "baobabs", "chameleons", "tortoises", "history", "Merina Kingdom", "Andrianampoinimerina", "King Radama I", "habitats", "conservation", "planning", "itineraries", "protected areas", "Malagasy language", "2010s", "travel", "culture", "biodiversity", "ecotourism"]
+}

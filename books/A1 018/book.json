@@ -1,0 +1,111 @@
+{
+  "id": "A1 018",
+  "title": "MADAGASCAR Magazine nº 114 — Biodiversité : Un atout pour le développement durable",
+  "author": "MADAGASCAR Magazine",
+  "year": 2024,
+  "decade": "2020s",
+  "topic": "Ecology & Conservation",
+  "lang": "French",
+  "format": "A1 018",
+  "rating": 0,
+  "pages": 42,
+  "publisher": "MADAGASCAR Magazine",
+  "collection": "MADAGASCAR Magazine",
+  "coverImg": "books/A1 018/A1 018.png",
+  "desc": "MADAGASCAR Magazine, le premier magazine des échanges économiques, commerciaux, culturels et touristiques. Juin - Juillet - Août 2024 - Madagascar Magazine nº 114. Biodiversité : Un atout pour le développement durable.",
+  "toc": [
+    {
+      "num": "6",
+      "chapter": "Echos d'ici et de Là-bas",
+      "sub": "20e Anniversaire Havatsa-UPEM France; La CMA en action sur le Terrain",
+      "page": 6
+    },
+    {
+      "num": "8 et 10",
+      "chapter": "Les Sorties de RANI",
+      "sub": "Exposition «Toutankhamon»; La Maison Médard; L'APE s'intéresse aux élections UE",
+      "page": 8
+    },
+    {
+      "num": "12",
+      "chapter": "Interview",
+      "sub": "Tefy Ranaivo, Président de la Chambre des Métiers et de l'Artisanat",
+      "page": 12
+    },
+    {
+      "num": "14",
+      "chapter": "Profil et Vie des Entreprises",
+      "sub": "Interview de Dany Randriakoto, Directeur associé de Real Premium",
+      "page": 14
+    },
+    {
+      "num": "16",
+      "chapter": "Réformes et Economie",
+      "sub": "Les minerais essentiels au service du développement de l'Afrique subsaharienne",
+      "page": 16
+    },
+    {
+      "num": "18",
+      "chapter": "Technologie et Partenariat",
+      "sub": "Cibes Digital Summit 2024: Pour façonner le destin numérique de l'Afrique",
+      "page": 18
+    },
+    {
+      "num": "20",
+      "chapter": "Madagascar National Parks",
+      "sub": "Association mandataire de l'Etat depuis 1991, gérant 43 Aires Protégées. Mission: Conserver un réseau national de Parcs et Réserves représentatifs du patrimoine naturel. Featured Parks in this issue: Lokobe, Isalo, Montagne d'Ambre, Ankarafantsika, and Nosy Hara.",
+      "page": 20
+    },
+    {
+      "num": "26",
+      "chapter": "Profil et Action Associative",
+      "sub": "Interview de Anditeha Rovandratovo, Présidente de l'Association \"Tandroy Ro Vatae\"",
+      "page": 26
+    },
+    {
+      "num": "28",
+      "chapter": "Economie et Développement",
+      "sub": "Le Port de Toamasina se prépare à devenir l'un des ports les plus compétitifs de l'Océan Indien",
+      "page": 28
+    },
+    {
+      "num": "30",
+      "chapter": "Science et Découverte",
+      "sub": "Le Baobab - Un arbre originaire de Madagascar",
+      "page": 30
+    },
+    {
+      "num": "32 à 37",
+      "chapter": "Environnement et Biodiversité",
+      "sub": "Madagascar: Un des Hotspots en danger. 8,8 millions de dollars pour sauver la biodiversité à Madagascar. 10e Dialogue Africain pour la biodiversité. Biodiversité: Un atout pour le développement durable à Madagascar.",
+      "page": 32
+    },
+    {
+      "num": "38 et 40",
+      "chapter": "Partenariat et Développement",
+      "sub": "Diner-Conférence et Apéritif-Rencontres du CEOI.",
+      "page": 38
+    },
+    {
+      "num": "42",
+      "chapter": "Tourisme et Développement",
+      "sub": "Madagascar: À l'heure de la Haute saison touristique.",
+      "page": 42
+    },
+    {
+      "num": "—",
+      "chapter": "Contact Info",
+      "sub": "Tél: 06 16 47 41 34 - mail: madmag2@wanadoo.fr",
+      "page": 2
+    }
+  ],
+  "extract": {
+    "title": "Madagascar National Parks",
+    "page": 20,
+    "paragraphs": [
+      "Association mandataire de l'Etat depuis 1991, gérant 43 Aires Protégées.",
+      "Mission: Conserver un réseau national de Parcs et Réserves représentatifs du patrimoine naturel.",
+      "Featured Parks in this issue: Lokobe, Isalo, Montagne d'Ambre, Ankarafantsika, and Nosy Hara."
+    ]
+  }
+}

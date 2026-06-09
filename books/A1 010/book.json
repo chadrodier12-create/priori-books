@@ -1,0 +1,216 @@
+{
+  "id": "A1 010",
+  "title": "Madagascar",
+  "author": "Lonely Planet",
+  "year": 2023,
+  "decade": "2020s",
+  "topic": "Travel & Geography",
+  "lang": "English",
+  "format": "A1 010",
+  "rating": 4.8,
+  "pages": 256,
+  "publisher": "Lonely Planet",
+  "collection": "Lonely Planet Travel Guides",
+  "edition": "10th Edition",
+  "isbn": "978-1-78868-840-6",
+  "coverImg": "books/A1 010/A1 010.png",
+
+  "desc": "Completely revised 10th edition of Lonely Planet Madagascar. Combining practical travel information, regional guides, wildlife coverage, cultural essays, outdoor activities and detailed planning resources, this volume explores every major region of Madagascar from Antananarivo and the Highlands to Nosy Be, Masoala, Isalo and the remote western coast. Includes extensive advice on transport, accommodation, health, responsible travel and Malagasy culture, alongside dedicated features on biodiversity, food, history and island life.",
+
+  "toc": [
+    {
+      "num": "Plan",
+      "chapter": "Madagascar: The Journey Begins Here",
+      "page": 4
+    },
+    {
+      "num": "Plan",
+      "chapter": "Map",
+      "page": 6
+    },
+    {
+      "num": "Plan",
+      "chapter": "Our Picks",
+      "page": 8
+    },
+    {
+      "num": "Plan",
+      "chapter": "Regions & Cities",
+      "page": 20
+    },
+    {
+      "num": "Plan",
+      "chapter": "Itineraries",
+      "page": 22
+    },
+    {
+      "num": "Plan",
+      "chapter": "When to Go",
+      "page": 28
+    },
+    {
+      "num": "Plan",
+      "chapter": "Get Prepared",
+      "page": 30
+    },
+    {
+      "num": "Plan",
+      "chapter": "The Food Scene",
+      "page": 32
+    },
+    {
+      "num": "Plan",
+      "chapter": "The Outdoors",
+      "page": 36
+    },
+
+    {
+      "num": "Guide",
+      "chapter": "Antananarivo",
+      "sub": "Find Your Way · Plan Your Time · Haute-Ville · Basse-Ville · Around Antananarivo",
+      "page": 44
+    },
+
+    {
+      "num": "Guide",
+      "chapter": "Central Madagascar",
+      "sub": "Ambositra · Beyond Ambositra · Fianarantsoa · Beyond Fianarantsoa",
+      "page": 62
+    },
+
+    {
+      "num": "Guide",
+      "chapter": "Southern Madagascar",
+      "sub": "Parc National Isalo · Parc National Zombitse-Vohibasia · Great Reef · Fort Dauphin (Taolagnaro) · Beyond Fort Dauphin",
+      "page": 87
+    },
+
+    {
+      "num": "Guide",
+      "chapter": "Western Madagascar",
+      "sub": "Majunga (Mahajanga) · Beyond Majunga · Morondava · Beyond Morondava",
+      "page": 112
+    },
+
+    {
+      "num": "Guide",
+      "chapter": "Northern Madagascar",
+      "sub": "Nosy Be · Beyond Nosy Be · Diego Suarez (Antsiranana) · Beyond Diego Suarez · Sambava · Beyond Sambava",
+      "page": 137
+    },
+
+    {
+      "num": "Guide",
+      "chapter": "Eastern Madagascar",
+      "sub": "Parc National Andasibe Mantadia · Pangalanes Lakes · Tamatave Coast · Île Sainte Marie · Baie d'Antongil & Masoala Peninsula",
+      "page": 174
+    },
+
+    {
+      "num": "Toolkit",
+      "chapter": "Arriving",
+      "page": 212
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Getting Around",
+      "page": 213
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Hiring a Vehicle & Driver",
+      "page": 214
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Accommodation",
+      "page": 215
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Money",
+      "page": 216
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Health & Safe Travel",
+      "page": 217
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Food, Drink & Nightlife",
+      "page": 218
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Responsible Travel",
+      "page": 220
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "LGBTIQ+ Travellers",
+      "page": 222
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Accessible Travel",
+      "page": 223
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Family Travel",
+      "page": 224
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Nuts & Bolts",
+      "page": 225
+    },
+    {
+      "num": "Toolkit",
+      "chapter": "Language",
+      "page": 226
+    },
+
+    {
+      "num": "Storybook",
+      "chapter": "A History of Madagascar in 15 Places",
+      "page": 230
+    },
+    {
+      "num": "Storybook",
+      "chapter": "Meet the Malagasy",
+      "page": 234
+    },
+    {
+      "num": "Storybook",
+      "chapter": "The Eighth Continent",
+      "page": 236
+    },
+    {
+      "num": "Storybook",
+      "chapter": "The Good, the Bad & the Ugly",
+      "page": 244
+    },
+    {
+      "num": "Storybook",
+      "chapter": "An Island Built on Spices",
+      "page": 247
+    },
+    {
+      "num": "Storybook",
+      "chapter": "Life & Death in Madagascar",
+      "page": 250
+    }
+  ],
+
+  "extract": {
+    "title": "Western Madagascar — Belo-sur-Mer",
+    "page": 131,
+    "paragraphs": [
+      "In the early morning and late afternoon, wander amid the fishers and their boats as they haul in their catch or mend their nets by the sea. Or watch as the skilled boatbuilders of the village craft the pirogues and boutres (single-masted dhows used for cargo) Belo-sur-Mer is still famous for.",
+      "All of the hotels can arrange pirogue-and-snorkelling excursions out to Nosy Andrahovo. Take a picnic lunch to enjoy under the palm trees and you're all set for paradise.",
+      "Not many people make it out here. Their loss. Deliciously remote, and not to be confused with the better-known Réserve Forestière de Kirindy, the 722-sq-km Parc National Kirindy-Mitea is wild and beautiful."
+    ]
+  }
+}
